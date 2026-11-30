@@ -63,7 +63,11 @@ const REGISTRE = {
    "nom": "François Hollande"
   },
   {
-   "nom": "Dominique de Villepin"
+   "nom": "Dominique de Villepin",
+   "couleur": "#86a8d8",
+   "bloc": "Centre et droite",
+   "court": "Villepin",
+   "toujours_petit": true
   },
   {
    "nom": "Gabriel Attal",
@@ -87,10 +91,18 @@ const REGISTRE = {
    "bloc": "Centre et droite"
   },
   {
-   "nom": "Natacha Polony"
+   "nom": "Natacha Polony",
+   "couleur": "#d9c27e",
+   "bloc": "Centre et droite",
+   "court": "Polony",
+   "toujours_petit": true
   },
   {
-   "nom": "Teddy Riner"
+   "nom": "Teddy Riner",
+   "couleur": "#c79a4e",
+   "bloc": "Centre et droite",
+   "court": "Riner",
+   "toujours_petit": true
   },
   {
    "nom": "David Lisnard",
@@ -106,7 +118,11 @@ const REGISTRE = {
    ]
   },
   {
-   "nom": "François Asselineau"
+   "nom": "François Asselineau",
+   "couleur": "#a79fcf",
+   "bloc": "Extrême droite",
+   "court": "Asselineau",
+   "toujours_petit": true
   },
   {
    "nom": "Nicolas Dupont-Aignan",
