@@ -7,8 +7,8 @@
 <title>Méthodes · Carte sociale du vote</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=1bfb404">
-<script src="theme.js?v=1bfb404"></script>
+<link rel="stylesheet" href="style.css?v=2d6ec41">
+<script src="theme.js?v=2d6ec41"></script>
 </head>
 <body>
 <nav class="onglets" aria-label="Pages du site"><a href="index.html">Présentation</a><a href="carte.html">Carte</a><a href="electorats.html">Électorat par candidat</a><a href="methodes.html" aria-current="page">Méthodes</a><a href="limites.html">Limites</a><label class="theme"><input type="checkbox" id="theme"> Mode clair</label></nav>
@@ -218,7 +218,7 @@
     <details class="detail">
     <summary>Explication détaillée</summary>
     <h3>Justification</h3>
-    <p>L'enquête du Cevipof date de septembre et ne comprend pas tous les candidats (David Lisnard et Christine Lagarde en sont absents). D'autres instituts publient le vote par âge, et Cluster17 publie également le vote par diplôme. Leur moyenne évite de dépendre d'une seule enquête.</p>
+    <p>L'enquête du Cevipof date de septembre et ne comprend pas tous les candidats (David Lisnard, Christine Lagarde, Dominique de Villepin, Natacha Polony, Teddy Riner et François Asselineau en sont absents). D'autres instituts publient le vote par âge, et Cluster17 publie également le vote par diplôme. Leur moyenne évite de dépendre d'une seule enquête.</p>
     <h3>Méthode</h3>
     <p>Pour chaque candidat, on calcule un indice par groupe (tranche d'âge ou niveau de diplôme) : son score moyen dans le groupe divisé par son score moyen d'ensemble, les deux moyennes étant pondérées sur l'ensemble des sondages et des hypothèses où il figure :</p>
     <p class="formule"><var>Ī<sub>k</sub></var>(<var>g</var>) = Σ <var>w</var> × score<sub><var>k</var></sub>(<var>g</var>) / Σ <var>w</var> × score<sub><var>k</var></sub>, &nbsp; <var>w</var> = min(<var>n</var>, 1 500) / nb d'hypothèses × exp(−½ (ancienneté / 45 j)²)</p>
@@ -228,10 +228,10 @@
       <li>La pondération par l'ancienneté réduit de 40&nbsp;% le poids d'un sondage réalisé 45 jours avant le plus récent.</li>
       <li>Les tranches propres à chaque institut sont ramenées à cinq tranches communes (18-24, 25-34, 35-49, 50-64, 65 ans et plus). Les tranches 65-74 et 75 ans et plus sont regroupées, et la tranche 18-34 compte pour 18-24 et pour 25-34, avec un demi-poids dans chacune.</li>
     </ul>
-    <p>Âge : sept sondages de cinq instituts. Leurs poids respectifs sont les suivants : Cluster17 (octobre) 24&nbsp;%, Elabe (novembre) 18&nbsp;%, Odoxa 18&nbsp;%, OpinionWay 12&nbsp;%, Cluster17 (novembre) 12&nbsp;%, Cevipof 9&nbsp;% (plus 2&nbsp;% au titre du profil d'appui de David Lisnard et d'Christine Lagarde, voir plus bas), Elabe (août) 4&nbsp;%. Ces sondages concordent : l'indice de Jean-Luc Mélenchon atteint 2,4 chez les 18-24 ans, et celui de Marine Le Pen culmine à 1,19 chez les 50-64 ans.</p>
+    <p>Âge : huit sondages de cinq instituts. Leurs poids respectifs sont les suivants : Cluster17 (octobre) 19&nbsp;%, Elabe (novembre) 17&nbsp;%, Cluster17 (24-26 novembre) 16&nbsp;%, Odoxa 14&nbsp;%, Cluster17 (9-10 novembre) 11&nbsp;%, OpinionWay 11&nbsp;%, Cevipof 6&nbsp;% (plus 4&nbsp;% au titre des profils d'appui des candidats absents de son enquête, voir plus bas), Elabe (août) 2&nbsp;%. Ces sondages concordent : l'indice de Jean-Luc Mélenchon atteint 2,4 chez les 18-24 ans, et celui de Marine Le Pen culmine à 1,19 chez les 50-64 ans.</p>
     <figure class="graphe" id="g-ind-age"><figcaption><b>Indice par âge : score dans la tranche rapporté au score d'ensemble</b><span>moyenne pondérée des instituts, cinq principaux candidats</span></figcaption><div class="g-corps"></div><p class=g-note>Un indice supérieur à 1 signifie que le candidat obtient dans la tranche un score supérieur à sa moyenne.</p></figure>
-    <p>Diplôme : cinq groupes (moins que le baccalauréat, baccalauréat, bac+2, bac+3/4, bac+5). Seul Cluster17 publie des résultats par diplôme (deux vagues, représentant 56&nbsp;% du poids). Le modèle de l'étape 3 compte comme un sondage de 1 500 suffrages exprimés (44&nbsp;%, dont 6&nbsp;% au titre du profil d'appui de David Lisnard et d'Christine Lagarde) et sert de point d'appui. L'indice de Marine Le Pen s'établit à 1,44 chez les non-bacheliers et à 0,49 chez les diplômés de bac+5.</p>
-    <p>Candidats absents de l'enquête du Cevipof. David Lisnard et Christine Lagarde n'ont pas de profil dans le modèle. Sans point d'appui, le profil d'Christine Lagarde reposait sur une seule hypothèse d'un seul sondage (<var>Ī</var> = 0,45 chez les non-bacheliers, 1,76 chez les diplômés de bac+5). Chacun reçoit donc comme point d'appui le profil du candidat dont il reprend le point de départ à l'étape 5 (Bruno Retailleau pour David Lisnard, Édouard Philippe pour Christine Lagarde), avec le poids du Cevipof pour l'âge et celui du modèle pour le diplôme. Les indices d'Christine Lagarde passent ainsi à 0,73 et 1,36.</p>
+    <p>Diplôme : cinq groupes (moins que le baccalauréat, baccalauréat, bac+2, bac+3/4, bac+5). Seul Cluster17 publie des résultats par diplôme (trois vagues, représentant 57&nbsp;% du poids). Le modèle de l'étape 3 compte comme un sondage de 1 500 suffrages exprimés (42&nbsp;%, dont 12&nbsp;% au titre des profils d'appui des candidats absents de l'enquête du Cevipof) et sert de point d'appui. L'indice de Marine Le Pen s'établit à 1,44 chez les non-bacheliers et à 0,49 chez les diplômés de bac+5.</p>
+    <p>Candidats absents de l'enquête du Cevipof. David Lisnard et Christine Lagarde n'ont pas de profil dans le modèle. Sans point d'appui, le profil d'Christine Lagarde reposait sur une seule hypothèse d'un seul sondage (<var>Ī</var> = 0,45 chez les non-bacheliers, 1,76 chez les diplômés de bac+5). Chacun reçoit donc comme point d'appui le profil du candidat dont il reprend le point de départ à l'étape 5 (Bruno Retailleau pour David Lisnard, Édouard Philippe pour Christine Lagarde), avec le poids du Cevipof pour l'âge et celui du modèle pour le diplôme. Les indices d'Christine Lagarde passent ainsi à 0,73 et 1,36. Dominique de Villepin, Natacha Polony et Teddy Riner, ajoutés avec le sondage de Cluster17 du 24-26 novembre, empruntent le profil de Raphaël Glucksmann, et François Asselineau celui de Nicolas Dupont-Aignan. Ce sont des approximations, faute de profil publié pour ces quatre candidats ; leurs scores, de 1,5 à 3&nbsp;%, pèsent peu sur les résultats.</p>
     <figure class="graphe" id="g-ind-dip"><figcaption><b>Indice par diplôme</b><span>moyenne du modèle et de Cluster17</span></figcaption><div class="g-corps"></div></figure>
     <h3>Contrôles</h3>
     <ul>
@@ -255,11 +255,11 @@
     <details class="detail">
     <summary>Explication détaillée</summary>
     <h3>Données</h3>
-    <p>La notice du sondage déposée auprès de la Commission des sondages fournit les scores de chaque hypothèse, en pourcentage des suffrages exprimés, et la participation retenue. Les sondages actuellement disponibles sont ceux de YouGov (19 novembre), d'Elabe (14 novembre), de Cluster17 (11 novembre) et de l'Ifop (3 novembre), auxquels s'ajoutent les six hypothèses du Cevipof. Celles-ci font l'objet du même calage, à une différence près : le Cevipof publie son propre vote par âge, mesuré sur 13 000 inscrits, et c'est ce profil qui est retenu à la place de la moyenne des instituts.</p>
+    <p>La notice du sondage déposée auprès de la Commission des sondages fournit les scores de chaque hypothèse, en pourcentage des suffrages exprimés, et la participation retenue. Les sondages actuellement disponibles sont ceux de Cluster17 (30 novembre), de YouGov (19 novembre), d'Elabe (14 novembre), de Cluster17 (11 novembre) et de l'Ifop (3 novembre), auxquels s'ajoutent les six hypothèses du Cevipof. Celles-ci font l'objet du même calage, à une différence près : le Cevipof publie son propre vote par âge, mesuré sur 13 000 inscrits, et c'est ce profil qui est retenu à la place de la moyenne des instituts.</p>
     <h3>Méthode</h3>
     <p>a. Participation. Toutes les cases sont décalées d'une même constante sur l'échelle logit, de manière à retrouver la participation du sondage :</p>
     <p class="formule">logit <var>p</var>′(<var>a</var>, <var>d</var>) = logit <var>p</var>(<var>a</var>, <var>d</var>) + <var>c</var>′</p>
-    <p>b. Profil de départ. On retient le profil <var>S</var><sup>0</sup><sub><var>k</var></sub>(<var>a</var>, <var>d</var>) du candidat dans l'hypothèse du Cevipof la plus proche. Un candidat absent de cette enquête reprend celui d'un candidat proche : Bruno Retailleau pour David Lisnard, Édouard Philippe pour Christine Lagarde.</p>
+    <p>b. Profil de départ. On retient le profil <var>S</var><sup>0</sup><sub><var>k</var></sub>(<var>a</var>, <var>d</var>) du candidat dans l'hypothèse du Cevipof la plus proche. Un candidat absent de cette enquête reprend celui d'un candidat proche : Bruno Retailleau pour David Lisnard, Édouard Philippe pour Christine Lagarde, Raphaël Glucksmann pour Dominique de Villepin, Natacha Polony et Teddy Riner, Nicolas Dupont-Aignan pour François Asselineau.</p>
     <p>c. Cibles. Trois cibles doivent être atteintes simultanément :</p>
     <ul>
       <li>le score national de chaque candidat, exactement ;</li>
@@ -280,7 +280,7 @@
     <ul>
       <li>Les scores du sondage sont repris tels quels, avec leur marge d'erreur, de l'ordre de ±3&nbsp;points pour Marine Le Pen sur 1 000 suffrages exprimés.</li>
       <li>Un seul sondage est représenté à la fois. Les écarts entre instituts (Marine Le Pen entre 30,5 et 37&nbsp;%) apparaissent en changeant d'hypothèse, mais non sur une même figure.</li>
-      <li>Les profils empruntés (David Lisnard, Christine Lagarde) combinent les tableaux publiés par les instituts et le profil du candidat proche qui leur sert d'appui (étape 4).</li>
+      <li>Les profils empruntés (David Lisnard, Christine Lagarde, Dominique de Villepin, Natacha Polony, Teddy Riner, François Asselineau) combinent les tableaux publiés par les instituts et le profil du candidat proche qui leur sert d'appui (étape 4).</li>
       <li>Le taux de votes blancs et nuls est le même dans toutes les cases. Aucune source ne le donne par âge et par diplôme, et il varie d'une élection à l'autre. Une erreur sur ce taux modifie légèrement les voix de tous les candidats, mais non leurs scores parmi les exprimés.</li>
     </ul>
     <h3 id="fourchettes">Intervalles à 90&nbsp;%</h3>
@@ -398,7 +398,7 @@
       <li>Il s'agit d'intentions de vote et non de votes. À plusieurs mois du scrutin, les intentions, et plus encore la participation, évoluent. La pyramide décrit l'état des sondages et non le résultat de 2027.</li>
       <li>Les marges d'erreur augmentent dans les sous-groupes. Un sondage de 1 000 suffrages exprimés a une marge de 2 à 3&nbsp;points au niveau national, et bien davantage sur une tranche d'âge. Les petites cases (plus de 90 ans, jeunes diplômés de bac+5) sont les plus fragiles.</li>
       <li>Les profils évoluent lentement. Lorsqu'un candidat progresse dans un sondage, sa progression est répartie selon le profil moyen des instituts, et non selon ce que ce sondage mesure chez les jeunes ou les retraités.</li>
-      <li>Les profils empruntés (Bruno Retailleau pour David Lisnard, Édouard Philippe pour Christine Lagarde) servent de point de départ et d'appui ; les tableaux publiés par les instituts les corrigent, d'autant plus qu'ils sont nombreux.</li>
+      <li>Les profils empruntés (Bruno Retailleau pour David Lisnard, Édouard Philippe pour Christine Lagarde, Raphaël Glucksmann pour Dominique de Villepin, Natacha Polony et Teddy Riner, Nicolas Dupont-Aignan pour François Asselineau) servent de point de départ et d'appui ; les tableaux publiés par les instituts les corrigent, d'autant plus qu'ils sont nombreux.</li>
       <li>Ces résultats ne permettent aucune conclusion individuelle. Qu'un groupe vote à 40&nbsp;% pour un candidat ne dit rien du vote d'une personne de ce groupe : l'âge et le diplôme n'expliquent qu'une faible partie des comportements individuels.</li>
     </ul>
   </section>
@@ -420,12 +420,13 @@
       <li>Cevipof / Ipsos, Enquête électorale française, vague 3 (3-9 septembre 2026, 13 060 inscrits) : vote par âge et par profession, six hypothèses.</li>
       <li>Ipsos / Sopra Steria, sociologie des électorats du premier tour de 2022 (4 000 inscrits) : validation de la méthode et effet propre du diplôme.</li>
       <li>Ipsos / Sopra Steria, sociologie des électorats et profil des abstentionnistes du premier tour de 2017 (23 avril 2017) : test du modèle de participation sur 2017.</li>
-      <li>Vote par âge, et par diplôme pour Cluster17, relevé dans les rapports détaillés : Cluster17 pour Politico (19-22 octobre et 9-10 novembre), Elabe pour BFMTV et La Tribune Dimanche (26-28 août et 12-13 novembre), Odoxa pour Public Sénat et la presse régionale (24 septembre-7 octobre, 12 005 répondants), OpinionWay Presitrack (9-10 novembre).</li>
+      <li>Vote par âge, et par diplôme pour Cluster17, relevé dans les rapports détaillés : Cluster17 pour Politico (19-22 octobre, 9-10 novembre et 24-26 novembre), Elabe pour BFMTV et La Tribune Dimanche (26-28 août et 12-13 novembre), Odoxa pour Public Sénat et la presse régionale (24 septembre-7 octobre, 12 005 répondants), OpinionWay Presitrack (9-10 novembre).</li>
     </ul>
     <h3>Sondages affichés (notices de la Commission des sondages)</h3>
     <ul>
       <li>YouGov pour Le HuffPost, terrain du 12 au 17 novembre 2026 (1 030 personnes, dont 952 inscrits) : quatre des cinq hypothèses ; la cinquième, qui teste Dominique de Villepin et Teddy Riner, n'est pas reprise, faute de profils pour ces candidats. YouGov publie ses intentions parmi les « votants décidés », pondérés par leur intention d'aller voter, sans donner de taux de participation ; on retient celle du premier tour de 2022 des inscrits en France (74,9&nbsp;%). La notice ne comporte pas de résultats par âge ni par diplôme.</li>
       <li>Elabe pour BFMTV et La Tribune Dimanche, terrain des 12 et 13 novembre 2026 : deux des six configurations, celles qui ne testent que les candidats habituels. La participation est estimée à 72&nbsp;% : Elabe publie ses intentions parmi les inscrits qui évaluent entre 8 et 10 leur probabilité d'aller voter, sans en donner le nombre, et ses marges d'erreur sont calculées pour 1 000 personnes, soit environ 1 000 inscrits sur 1 391. C'est l'une des participations les moins assurées.</li>
+      <li>Cluster17 pour Politico, terrain du 24 au 26 novembre 2026 (1&nbsp;534 inscrits, en ligne) : cinq hypothèses, de neuf à seize candidats, avec le vote par âge (quatre tranches) et par diplôme. Aucune participation n'étant publiée, on retient celle du premier tour de 2022 des inscrits en France (74,9&nbsp;%).</li>
       <li>Cluster17 pour Politico, terrain des 9 et 10 novembre 2026 : trois hypothèses à onze candidats ; celle à dix-huit candidats n'est pas reprise, faute de profils pour les nouveaux candidats. Aucune participation n'étant publiée, on retient celle du premier tour de 2022 des inscrits en France (74,9&nbsp;%).</li>
       <li>Ifop pour LCI, terrain du 27 au 29 octobre 2026 : quatre hypothèses. Participation : 96,7&nbsp;% des inscrits envisagent de voter, dont 78&nbsp;% se disent « tout à fait certains », soit 75,4&nbsp;% des inscrits.</li>
       <li>Cevipof : ses six hypothèses, calées comme les autres sondages, mais avec son propre vote par âge et la participation de 2022 des inscrits en France (74,9&nbsp;%).</li>
@@ -446,9 +447,9 @@
   </section>
   <nav class="retour bas"><a href="#">↑ Haut de page</a></nav>
 </article>
-<script src="registre.js?v=1bfb404"></script>
-<script src="taches.js?v=1bfb404"></script>
-<script src="common.js?v=1bfb404"></script>
-<script src="methodes.js?v=1bfb404"></script>
+<script src="registre.js?v=2d6ec41"></script>
+<script src="taches.js?v=2d6ec41"></script>
+<script src="common.js?v=2d6ec41"></script>
+<script src="methodes.js?v=2d6ec41"></script>
 </body>
 </html>
